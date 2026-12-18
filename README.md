@@ -15,6 +15,21 @@
 
 ---
 
+### ⚔️ Featured project: War for Wraeclast
+
+<a href="https://github.com/RRossette/war-for-wraeclast">
+  <img src="https://raw.githubusercontent.com/RRossette/war-for-wraeclast/main/assets/map.png" alt="War for Wraeclast: live faction war map for Path of Exile 2" width="100%">
+</a>
+
+**The live map of the Path of Exile 2 faction war** (Conquerors of Wraeclast): every castle and capture updated every 5 minutes, a replay of the whole war, prices for every item, a farm ranking, official news and a Discord bot. English and Portuguese, no ads.
+
+[![Open the map](https://img.shields.io/badge/Open%20the%20map-poe2.dravion.app-b08550?style=for-the-badge)](https://poe2.dravion.app/en?ref=github-profile)
+[![Discord bot](https://img.shields.io/badge/Discord%20bot-add%20it-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://poe2.dravion.app/en/discord?ref=github-profile)
+[![Stars](https://img.shields.io/github/stars/RRossette/war-for-wraeclast?style=for-the-badge&logo=github&label=%E2%AD%90%20Star&color=2b2118)](https://github.com/RRossette/war-for-wraeclast)
+
+<sub>Next.js 16 · React 19 · Node.js 24 · SQLite · Docker · Caddy · discord.js, running on a VPS.</sub>
+
+---
 ### 🛠 Tech Stack
 
 **Backend & Languages**
